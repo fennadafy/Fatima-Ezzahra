@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Fatima Ezzahra 👋</h1>
+<h1 align="center">Hi there, I'm Fatima Ezzahra 👋</h1>
 
 <h3 align="center">
-Full Stack Developer • Java & Spring Boot Specialist
+Full Stack Developer • Java & Rust & Go & JS
 </h3>
 
 ---
@@ -10,7 +10,7 @@ Full Stack Developer • Java & Spring Boot Specialist
 
 I’m a **Full Stack Developer** passionate about building clean, scalable, and maintainable applications.
 
-Talent at Zone01 Oujda, where I'm building my skills.
+Talent at <a href="https://zone01oujda.ma/">Zone01Oujda</a>, where I'm building my skills.
 
 ---
 
