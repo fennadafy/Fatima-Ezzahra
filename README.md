@@ -10,7 +10,7 @@ Full Stack Developer • Java & Spring Boot Specialist
 
 I’m a **Full Stack Developer** passionate about building clean, scalable, and maintainable applications.
 
-I enjoy working on both frontend and backend, turning ideas into real-world applications using modern technologies.
+Talent at Zone01 Oujda, where I'm building my skills.
 
 ---
 
@@ -38,8 +38,6 @@ I enjoy working on both frontend and backend, turning ideas into real-world appl
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ---
 
@@ -60,20 +58,13 @@ I enjoy working on both frontend and backend, turning ideas into real-world appl
 
 ## 🎯 Current Focus
 
-- 🚀 Building production-ready full-stack applications  
-- 🧠 Improving backend architecture & API design  
-- 🐳 Containerizing applications with Docker  
-- 📚 Exploring scalable system design  
+- 🌐 Building full-stack applications
+- ☁️ Learning Cloud & DevOps
+- 🐳 Exploring Docker and containerization
+- 🚀 Improving deployment and automation skills
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fennadafy&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## 🌍 Let's Connect
 
@@ -89,7 +80,4 @@ I enjoy working on both frontend and backend, turning ideas into real-world appl
   <img src="assets/Icon Animation _ Infographic _ Motion graphics.gif" width="380" />
 </p>
 
-<p align="center">
-“Building scalable solutions, one commit at a time.”
-</p>
  
